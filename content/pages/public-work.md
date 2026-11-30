@@ -12,7 +12,7 @@ sections:
     actions:
       - type: Link
         label: Explore More
-        url: /NPCC
+        url: https://www.nyc.gov/content/climate/pages/reports-and-publications/new-york-city-panel-on-climate-change-npcc
         showIcon: true
         icon: arrowRight
         iconPosition: right

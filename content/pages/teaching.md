@@ -107,6 +107,35 @@ sections:
           - pb-2
       subtitle:
         fontWeight: 700
+  - type: GenericSection
+    title:
+      type: TitleBlock
+      text: ''
+      color: text-dark
+    subtitle: Delta Cities Coastal Resilience Studio
+    text: >-
+      An interdisciplinary advanced studio addressing the short-, mid-, and
+      long-term adaptation and mitigation of climate change in waterfront
+      communities through innovative and just design strategies.
+    actions:
+      - type: Link
+        label: Explore More
+        altText: ''
+        url: /Delta Cities Coastal Resilience Studio
+        showIcon: true
+        icon: arrowRight
+        iconPosition: right
+        style: primary
+        elementId: ''
+    colors: bg-light-fg-dark
+    styles:
+      self:
+        alignItems: center
+        padding:
+          - pt-2
+          - pb-2
+      subtitle:
+        fontWeight: 700
 slug: Teaching
 isDraft: false
 seo:

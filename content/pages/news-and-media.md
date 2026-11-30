@@ -9,48 +9,31 @@ sections:
         tagline: Feature 1
         subtitle: ''
         text: >+
-          *   The Straits Times Singapore: “LTA, NParks plant a cool idea at bus
-          stops islandwide”,
-              September 2022, https\://www\.straitstimes.com/singapore/transport/lta-nparks-plant-a-cool-ideaat-bus-stops-islandwide
+          * [Mapping Microclimates](https://www.pratt.edu/prattfolio/stories/mapping-microclimates-yuliya-dzyuban/), Pratt News, Summer 2025
 
 
-          *   New York Times: “How Hot and Humid Singapore Is Trying to Cool
-          Itself Down”, August 2022,
-          https\://www\.nytimes.com/2022/08/01/world/asia/singapore-cooling-heat-climate.html
+          * [LTA, NParks plant a cool idea at bus stops islandwide](https://www.straitstimes.com/singapore/transport/lta-nparks-plant-a-cool-ideaat-bus-stops-islandwide), The Straits Times Singapore, September 2022
 
 
-
-          *   The Straits Times Singapore: “Is weather app accurate? SMU
-          researchers eye better way to
-              measure urban heat”, July 2022, https\://www\.straitstimes.com/singapore/environment/is-weatherapp-accurate-smu-researchers-eye-better-way-to-measure-urban-heat?close=true
+          * [How Hot and Humid Singapore Is Trying to Cool Itself Down](https://www.nytimes.com/2022/08/01/world/asia/singapore-cooling-heat-climate.html), New York Times, August 2022
 
 
-          *   Future cities episode 68: “Heat Risk”, August 2022,
-          https\://www\.stitcher.com/show/futurecities/episode/heat-risk-205402184
+          * [Heat Risk](https://www.stitcher.com/show/futurecities/episode/heat-risk-205402184), Future Cities, episode 68, August 2022
 
 
-
-          *   Tomorrow City - S1E2: Sun. August 2021.
-          https\://www\.channelnewsasia.com/watch/tomorrowcity/sun-2129581,
-          https\://sec.ethz.ch/news-events/news/2021/09/cooling-singapore-in-tomorrowcity.html
+          * [Is weather app accurate? SMU researchers eye better way to measure urban heat](https://www.straitstimes.com/singapore/environment/is-weatherapp-accurate-smu-researchers-eye-better-way-to-measure-urban-heat?close=true), The Straits Times Singapore, July 2022
 
 
-
-          *   Future cities episode 21: Resilience to heat and floods in
-          Hermosillo, Mexico, August 2019.
-              https\://sustainability-innovation.asu.edu/urbanresilience/news/archive/future-cities-episode-21-
-              resilience-to-heat-and-floods-in-hermosillo-mexico
+          * [Tomorrow City - S1E2: Sun](https://www.channelnewsasia.com/watch/tomorrowcity/sun-2129581), Channel NewsAsia / [ETH Zurich](https://sec.ethz.ch/news-events/news/2021/09/cooling-singapore-in-tomorrowcity.html), August 2021
 
 
-          *   Future cities episode 17: Perceptions of Heat and thermal comfort,
-          February 2019.
-              https\://sustainability-innovation.asu.edu/urbanresilience/news/archive/future-cities-episode-17-
-              perceptions-of-heat-and-thermal-comfort
+          * [Resilience to heat and floods in Hermosillo, Mexico](https://sustainability-innovation.asu.edu/urbanresilience/news/archive/future-cities-episode-21-resilience-to-heat-and-floods-in-hermosillo-mexico), Future Cities, episode 21, August 2019
 
 
-          *   ABC 15 Morning News, “Tracking heat, cooling cities down”, October
-          2018
+          * [Perceptions of Heat and thermal comfort](https://sustainability-innovation.asu.edu/urbanresilience/news/archive/future-cities-episode-17-perceptions-of-heat-and-thermal-comfort), Future Cities, episode 17, February 2019
 
+
+          * ABC 15 Morning News: “Tracking heat, cooling cities down”, October 2018
 
 
         image:
@@ -69,7 +52,6 @@ sections:
               - pl-9
               - pr-9
             textAlign: left
-            borderRadius: large
             flexDirection: row
             justifyContent: center
     variant: tabs-nav
