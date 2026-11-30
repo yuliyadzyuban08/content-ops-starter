@@ -1,19 +1,28 @@
 ---
 type: PageLayout
-title: Contact
+title: Reach Out
 sections:
   - type: GenericSection
     title:
       type: TitleBlock
       text: ''
       color: text-dark
-    subtitle: 'Email : ydzyuban@pratt.edu'
+    subtitle: 'Let’s connect'
     text: >+
 
       I welcome your questions, collaboration inquiries, and feedback! Whether
       you’re a student, researcher, or professional interested in sustainable
       environmental systems, I am happy to connect and discuss ideas, projects,
       or opportunities.
+
+
+      **Email:** [ydzyuban@pratt.edu](mailto:ydzyuban@pratt.edu)
+
+
+      **LinkedIn:** [linkedin.com/in/yuliya-dzyuban-03909939](https://www.linkedin.com/in/yuliya-dzyuban-03909939/)
+
+
+      **Instagram:** [@ydzyuban](https://www.instagram.com/ydzyuban/)
 
     actions: []
     media:
@@ -62,11 +71,11 @@ sections:
       label: Contact Information
       color: text-primary
     colors: bg-light-fg-dark
-slug: Contact
+slug: Reach Out
 seo:
   type: Seo
-  metaTitle: Pricing - Demo site
-  metaDescription: This is the pricing page built with Netlify Create.
+  metaTitle: Reach Out - Yuliya Dzyuban
+  metaDescription: Get in touch with Yuliya Dzyuban.
   socialImage: /images/main-hero.jpg
   metaTags: []
 ---

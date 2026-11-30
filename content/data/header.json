@@ -22,6 +22,17 @@
         },
         {
             "type": "Link",
+            "label": "Collective Cool Cities",
+            "altText": "Collective Cool Cities",
+            "url": "/Collective Cool Cities",
+            "showIcon": false,
+            "icon": "arrowRight",
+            "iconPosition": "right",
+            "style": "secondary",
+            "elementId": ""
+        },
+        {
+            "type": "Link",
             "label": "Teaching ",
             "altText": "Teaching ",
             "url": "/Teaching ",
@@ -69,6 +80,17 @@
             "label": "News and Media",
             "altText": "",
             "url": "/News and Media",
+            "showIcon": false,
+            "icon": "arrowRight",
+            "iconPosition": "right",
+            "style": "secondary",
+            "elementId": ""
+        },
+        {
+            "type": "Link",
+            "label": "Reach Out",
+            "altText": "Reach Out",
+            "url": "/Reach Out",
             "showIcon": false,
             "icon": "arrowRight",
             "iconPosition": "right",

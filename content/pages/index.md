@@ -38,50 +38,6 @@ sections:
           - pb-2
       subtitle:
         textAlign: center
-  - type: CarouselSection
-    items:
-      - type: FeaturedItem
-        title: ''
-        tagline: Feature 1
-        subtitle: 'Contact :'
-        text: >
-          Email : <ydzyuban@pratt.edu>
-
-
-          LinkedIn :
-          [https://www.linkedin.com/in/yuliya-dzyuban-03909939/](https://www.linkedin.com/in/yuliya-dzyuban-03909939/Instagram)
-
-
-          Instagram : ydzyuban
-        image:
-          type: ImageBlock
-          altText: Featured item
-          styles:
-            self:
-              borderRadius: medium
-        actions: []
-        colors: bg-light-fg-dark
-        styles:
-          self:
-            padding:
-              - pt-1
-              - pb-1
-              - pl-9
-              - pr-9
-            textAlign: left
-            borderRadius: large
-            flexDirection: row
-            justifyContent: center
-    variant: tabs-nav
-    colors: bg-light-fg-dark
-    styles:
-      self:
-        justifyContent: center
-        padding:
-          - pt-2
-          - pb-2
-      subtitle:
-        textAlign: center
 slug: /
 seo:
   type: Seo
